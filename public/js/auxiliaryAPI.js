@@ -18,14 +18,14 @@ exports.getGreetingDependOnTime =  function (myDate) {
     if (dateBegin.getTime() < dateCurrent.getTime()) {
         if (dateCurrent.getTime() >= dateEnd.getTime()) {
 
-            return "Guten Morgen"
+            return "Guten Morgen Clarissa"
         }
         else {
-            return "Guten Abend"
+            return "Guten Abend Clarissa"
         }
     } else {
         newVariable = dateCurrent.getTime()
         console.log("For debugging: ") + dateBegin.getTime() + " " + dateCurrent.getTime() + " " + dateEnd.getTime()
-        return "Guten Morgen"
+        return "Guten Morgen Clarissa"
     }
 }
